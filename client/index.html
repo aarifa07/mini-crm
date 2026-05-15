@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <title>Mini CRM</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<input
+type="text"
+id="search"
+placeholder="Search Leads..."
+onkeyup="searchLeads()"
+/>
+
+<body>
+
+  <h1>Client Lead Management System</h1>
+
+  <div class="analytics">
+
+  <div class="analytics-card">
+    <p>Total Leads</p>
+    <h2 id="totalLeads">0</h2>
+  </div>
+
+  <div class="analytics-card">
+    <p>Converted Leads</p>
+    <h2 id="convertedLeads">0</h2>
+  </div>
+
+</div> 
+
+  <form id="leadForm">
+
+    <input type="text" placeholder="Name" id="name" required>
+
+    <input type="email" placeholder="Email" id="email" required>
+
+    <input type="text" placeholder="Phone" id="phone">
+
+    <button type="submit">Add Lead</button>
+
+  </form>
+
+  <div id="leadsContainer"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
